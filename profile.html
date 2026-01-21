@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - MathMaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="profile-page">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo">Math<span style="color: var(--secondary-color);">Master</span></a>
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <span style="font-weight: 500; color: var(--secondary-color);">Hello, Student</span>
+                <a href="index.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 0.9rem;">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="container section">
+        <h2 class="section-title" style="text-align: left; margin-bottom: 40px;">My Learning Dashboard</h2>
+
+        <div class="dashboard-grid">
+            <!-- Sidebar / Stats -->
+            <div class="dashboard-sidebar">
+                <div class="card stat-card">
+                    <div class="stat-icon"><i class="fas fa-fire"></i></div>
+                    <h3>12</h3>
+                    <p>Day Streak</p>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <h3>450</h3>
+                    <p>Total Points</p>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <h3>15h</h3>
+                    <p>Learning Time</p>
+                </div>
+            </div>
+
+            <!-- Main Course List -->
+            <div class="dashboard-content">
+                <h3 style="margin-bottom: 20px; color: var(--secondary-color);">Enrolled Courses</h3>
+
+                <!-- Course Item 1 -->
+                <div class="course-progress-card">
+                    <div class="course-info">
+                        <h4>Class 10 Mathematics (Board Exam Special)</h4>
+                        <p>Next Lesson: Quadratic Equations</p>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 65%;"></div>
+                    </div>
+                    <span>65% Complete</span>
+                    <a href="course-details.html" class="btn btn-primary"
+                        style="margin-top: 15px; width: 100%; text-align:center; display:block;">Continue Learning</a>
+                </div>
+
+                <!-- Course Item 2 -->
+                <div class="course-progress-card">
+                    <div class="course-info">
+                        <h4>JEE Mains Crash Course</h4>
+                        <p>Next Lesson: Limits and Derivatives</p>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" style="width: 30%;"></div>
+                    </div>
+                    <span>30% Complete</span>
+                    <a href="course-details.html" class="btn btn-primary"
+                        style="margin-top: 15px; width: 100%; text-align:center; display:block;">Continue Learning</a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: auto;">
+        <div class="container">
+            <div class="footer-bottom" style="border: none;">
+                <p>&copy; 2026 MathMaster Tuition. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
